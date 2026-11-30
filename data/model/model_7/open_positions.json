@@ -1,1 +1,1 @@
-{"provider":"model_7","open_positions":[{"shadow_fill_id":17114,"entry_ts":"2026-11-30T13:34:57.365368","symbol":"TME","direction":"LONG","entry_price":10.52,"shares":99,"notional":1041.48,"invalidation":10.47,"take_profit_price":10.65,"take_profit_trailing_pct":null,"decision_id":245553,"stop_unguarded":false,"current_price":10.495000000000001,"mark_ts":"2026-11-30T18:45:11.190116+00:00","mark_basis":"nbbo_mid","mark_bid":10.49,"mark_ask":10.5,"unrealized_pnl":-2.4749999999998593,"unrealized_pct":-0.23764258555131731}]}
+{"provider":"model_7","open_positions":[]}
