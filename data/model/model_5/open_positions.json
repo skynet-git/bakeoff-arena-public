@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":17138,"entry_ts":"2026-11-30T15:10:19.653808","symbol":"CHA","direction":"LONG","entry_price":10.89,"shares":105,"notional":1143.45,"invalidation":10.84,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":246594,"stop_unguarded":false,"current_price":10.98,"mark_ts":"2026-11-30T20:14:50.102473+00:00","mark_basis":"nbbo_mid","mark_bid":10.93,"mark_ask":11.03,"unrealized_pnl":9.449999999999985,"unrealized_pct":0.8264462809917341}]}
+{"provider":"model_5","open_positions":[]}
