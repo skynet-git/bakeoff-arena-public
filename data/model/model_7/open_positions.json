@@ -1,1 +1,1 @@
-{"provider":"model_7","open_positions":[{"shadow_fill_id":17105,"entry_ts":"2026-11-30T12:45:08.578549","symbol":"YPF","direction":"SHORT","entry_price":33.07,"shares":23,"notional":760.61,"invalidation":33.24,"take_profit_price":32.75,"take_profit_trailing_pct":null,"decision_id":244880,"stop_unguarded":false,"current_price":33.055,"mark_ts":"2026-11-30T17:49:35.120064+00:00","mark_basis":"nbbo_mid","mark_bid":33.03,"mark_ask":33.08,"unrealized_pnl":0.3450000000000131,"unrealized_pct":0.045358330813427786}]}
+{"provider":"model_7","open_positions":[]}
