@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":17136,"entry_ts":"2026-11-30T14:49:38.799145","symbol":"GGAL","direction":"LONG","entry_price":29.18,"shares":98,"notional":2859.64,"invalidation":29.12,"take_profit_price":null,"take_profit_trailing_pct":0.25,"decision_id":246429,"stop_unguarded":false,"current_price":29.25,"mark_ts":"2026-11-30T19:55:03.706397+00:00","mark_basis":"nbbo_mid","mark_bid":29.22,"mark_ask":29.28,"unrealized_pnl":6.860000000000028,"unrealized_pct":0.23989033584647118}]}
+{"provider":"model_5","open_positions":[]}
