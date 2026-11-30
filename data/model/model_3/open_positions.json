@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[]}
+{"provider":"model_3","open_positions":[{"shadow_fill_id":16802,"entry_ts":"2026-11-30T09:45:20.469404","symbol":"DELL","direction":"LONG","entry_price":334.89,"shares":8,"notional":2679.12,"invalidation":331.5,"take_profit_price":null,"take_profit_trailing_pct":1.2,"decision_id":240010,"stop_unguarded":false,"current_price":336.315,"mark_ts":"2026-11-30T14:50:11.795709+00:00","mark_basis":"nbbo_mid","mark_bid":336.21,"mark_ask":336.42,"unrealized_pnl":11.400000000000091,"unrealized_pct":0.42551285496730606}]}
