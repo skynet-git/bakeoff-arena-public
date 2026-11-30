@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":17109,"entry_ts":"2026-11-30T13:12:17.967856","symbol":"STOK","direction":"LONG","entry_price":36.97,"shares":40,"notional":1478.8,"invalidation":36.29,"take_profit_price":37.2,"take_profit_trailing_pct":null,"decision_id":245302,"stop_unguarded":false,"current_price":36.815,"mark_ts":"2026-11-30T18:14:33.823733+00:00","mark_basis":"nbbo_mid","mark_bid":36.73,"mark_ask":36.9,"unrealized_pnl":-6.2000000000000455,"unrealized_pct":-0.4192588585339495}]}
+{"provider":"model_3","open_positions":[]}
