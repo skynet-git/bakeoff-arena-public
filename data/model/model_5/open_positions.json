@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[]}
+{"provider":"model_5","open_positions":[{"shadow_fill_id":17676,"entry_ts":"2026-12-01T13:26:07.656573","symbol":"TEM","direction":"SHORT","entry_price":63.1,"shares":42,"notional":2650.2000000000003,"invalidation":63.55,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":254840,"stop_unguarded":false,"current_price":63.150000000000006,"mark_ts":"2026-12-01T18:30:13.041293+00:00","mark_basis":"nbbo_mid","mark_bid":63.1,"mark_ask":63.2,"unrealized_pnl":-2.100000000000179,"unrealized_pct":-0.07923930269414303}]}
