@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[]}
+{"provider":"model_5","open_positions":[{"shadow_fill_id":17636,"entry_ts":"2026-12-01T12:59:34.574166","symbol":"CPRT","direction":"LONG","entry_price":31.2,"shares":86,"notional":2683.2,"invalidation":31.02,"take_profit_price":null,"take_profit_trailing_pct":0.3,"decision_id":254062,"stop_unguarded":false,"current_price":31.235,"mark_ts":"2026-12-01T18:05:12.975219+00:00","mark_basis":"nbbo_mid","mark_bid":31.23,"mark_ask":31.24,"unrealized_pnl":3.010000000000012,"unrealized_pct":0.11217948717948764}]}
