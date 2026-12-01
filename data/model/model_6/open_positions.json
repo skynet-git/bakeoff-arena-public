@@ -1,1 +1,1 @@
-{"provider":"model_6","open_positions":[]}
+{"provider":"model_6","open_positions":[{"shadow_fill_id":17704,"entry_ts":"2026-12-01T13:44:24.621612","symbol":"KNTK","direction":"LONG","entry_price":59.03,"shares":3,"notional":177.09,"invalidation":58.7,"take_profit_price":59.4,"take_profit_trailing_pct":null,"decision_id":255306,"stop_unguarded":false,"current_price":59.03,"mark_ts":"2026-12-01T18:45:14.595299+00:00","mark_basis":"nbbo_mid","mark_bid":59.0,"mark_ask":59.06,"unrealized_pnl":0.0,"unrealized_pct":0.0}]}
