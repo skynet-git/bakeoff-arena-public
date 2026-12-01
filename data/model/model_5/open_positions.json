@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":17654,"entry_ts":"2026-12-01T13:07:52.269277","symbol":"FMS","direction":"SHORT","entry_price":19.8,"shares":135,"notional":2673.0,"invalidation":19.87,"take_profit_price":null,"take_profit_trailing_pct":0.2,"decision_id":254315,"stop_unguarded":false,"current_price":19.685000000000002,"mark_ts":"2026-12-01T18:20:15.915727+00:00","mark_basis":"nbbo_mid","mark_bid":19.68,"mark_ask":19.69,"unrealized_pnl":15.524999999999789,"unrealized_pct":0.5808080808080729}]}
+{"provider":"model_5","open_positions":[]}
