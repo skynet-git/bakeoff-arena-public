@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":17756,"entry_ts":"2026-12-01T14:36:45.231004","symbol":"SR","direction":"LONG","entry_price":84.84,"shares":12,"notional":1018.08,"invalidation":84.62,"take_profit_price":null,"take_profit_trailing_pct":0.25,"decision_id":256238,"stop_unguarded":false,"current_price":85.39,"mark_ts":"2026-12-01T20:20:14.875234+00:00","mark_basis":"nbbo_mid","mark_bid":85.35,"mark_ask":85.43,"unrealized_pnl":6.599999999999966,"unrealized_pct":0.6482791136256448}]}
+{"provider":"model_5","open_positions":[]}
