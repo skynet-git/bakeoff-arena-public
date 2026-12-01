@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[]}
+{"provider":"model_3","open_positions":[{"shadow_fill_id":17220,"entry_ts":"2026-12-01T10:02:02.569920","symbol":"RBRK","direction":"LONG","entry_price":102.41,"shares":19,"notional":1945.79,"invalidation":101.0,"take_profit_price":104.2,"take_profit_trailing_pct":null,"decision_id":247640,"stop_unguarded":false,"current_price":102.33500000000001,"mark_ts":"2026-12-01T15:05:14.106707+00:00","mark_basis":"nbbo_mid","mark_bid":102.09,"mark_ask":102.58,"unrealized_pnl":-1.424999999999784,"unrealized_pct":-0.07323503564103957}]}
