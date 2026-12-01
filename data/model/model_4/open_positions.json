@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[{"shadow_fill_id":17774,"entry_ts":"2026-12-01T15:08:55.238567","symbol":"SIG","direction":"LONG","entry_price":106.97,"shares":15,"notional":1604.55,"invalidation":106.3,"take_profit_price":108.5,"take_profit_trailing_pct":null,"decision_id":256807,"stop_unguarded":false,"current_price":106.79,"mark_ts":"2026-12-01T20:15:15.494998+00:00","mark_basis":"nbbo_mid","mark_bid":106.68,"mark_ask":106.9,"unrealized_pnl":-2.699999999999889,"unrealized_pct":-0.16827147798447473}]}
+{"provider":"model_4","open_positions":[]}
