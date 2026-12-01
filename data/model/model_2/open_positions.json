@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[]}
+{"provider":"model_2","open_positions":[{"shadow_fill_id":17390,"entry_ts":"2026-12-01T11:02:44.542582","symbol":"PUBM","direction":"SHORT","entry_price":20.78,"shares":70,"notional":1454.6000000000001,"invalidation":21.18,"take_profit_price":null,"take_profit_trailing_pct":0.6,"decision_id":249732,"stop_unguarded":false,"current_price":20.950000000000003,"mark_ts":"2026-12-01T16:03:13.648912+00:00","mark_basis":"nbbo_mid","mark_bid":20.78,"mark_ask":21.12,"unrealized_pnl":-11.90000000000012,"unrealized_pct":-0.8180943214629532}]}
