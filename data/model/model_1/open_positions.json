@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[]}
+{"provider":"model_1","open_positions":[{"shadow_fill_id":17835,"entry_ts":"2026-12-02T09:39:41.998362","symbol":"ALAB","direction":"LONG","entry_price":204.41,"shares":4,"notional":817.64,"invalidation":201.3,"take_profit_price":210.0,"take_profit_trailing_pct":null,"decision_id":257607,"stop_unguarded":false,"current_price":204.42000000000002,"mark_ts":"2026-12-02T14:45:13.220719+00:00","mark_basis":"nbbo_mid","mark_bid":204.1,"mark_ask":204.74,"unrealized_pnl":0.04000000000007731,"unrealized_pct":0.004892128565148147}]}
