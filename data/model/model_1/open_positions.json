@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[]}
+{"provider":"model_1","open_positions":[{"shadow_fill_id":18451,"entry_ts":"2026-12-02T15:58:38.995522","symbol":"VSXY","direction":"SHORT","entry_price":96.8,"shares":8,"notional":774.4,"invalidation":97.1,"take_profit_price":96.3,"take_profit_trailing_pct":null,"decision_id":267897,"stop_unguarded":false,"current_price":96.61,"mark_ts":"2026-12-02T21:00:00.003695+00:00","mark_basis":"nbbo_mid","mark_bid":96.56,"mark_ask":96.66,"unrealized_pnl":1.5199999999999818,"unrealized_pct":0.19628099173553487}]}
