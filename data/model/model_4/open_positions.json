@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[{"shadow_fill_id":17896,"entry_ts":"2026-12-02T10:04:02.032071","symbol":"OKTA","direction":"LONG","entry_price":210.1,"shares":19,"notional":3991.9,"invalidation":205.5,"take_profit_price":214.5,"take_profit_trailing_pct":null,"decision_id":258067,"stop_unguarded":false,"current_price":210.39,"mark_ts":"2026-12-02T15:05:19.046801+00:00","mark_basis":"last_trade","mark_bid":null,"mark_ask":null,"unrealized_pnl":5.509999999999849,"unrealized_pct":0.13802950975725464}]}
+{"provider":"model_4","open_positions":[]}
