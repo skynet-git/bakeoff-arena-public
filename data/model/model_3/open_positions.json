@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":17856,"entry_ts":"2026-12-02T09:46:29.259691","symbol":"FCEL","direction":"LONG","entry_price":10.34,"shares":191,"notional":1974.94,"invalidation":10.1,"take_profit_price":10.55,"take_profit_trailing_pct":null,"decision_id":257704,"stop_unguarded":false,"current_price":10.33,"mark_ts":"2026-12-02T14:50:14.942271+00:00","mark_basis":"nbbo_mid","mark_bid":10.32,"mark_ask":10.34,"unrealized_pnl":-1.9099999999999593,"unrealized_pct":-0.09671179883945635}]}
+{"provider":"model_3","open_positions":[]}
