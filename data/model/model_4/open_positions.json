@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[]}
+{"provider":"model_4","open_positions":[{"shadow_fill_id":18224,"entry_ts":"2026-12-02T12:40:29.237744","symbol":"ARQQ","direction":"LONG","entry_price":15.26,"shares":278,"notional":4242.28,"invalidation":14.95,"take_profit_price":15.5,"take_profit_trailing_pct":null,"decision_id":263444,"stop_unguarded":false,"current_price":15.085,"mark_ts":"2026-12-02T17:45:09.079053+00:00","mark_basis":"nbbo_mid","mark_bid":14.93,"mark_ask":15.24,"unrealized_pnl":-48.64999999999971,"unrealized_pct":-1.1467889908256812}]}
