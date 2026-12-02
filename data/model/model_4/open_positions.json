@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[{"shadow_fill_id":18355,"entry_ts":"2026-12-02T14:13:39.034615","symbol":"PCVX","direction":"LONG","entry_price":49.25,"shares":34,"notional":1674.5,"invalidation":49.05,"take_profit_price":50.6,"take_profit_trailing_pct":null,"decision_id":266263,"stop_unguarded":false,"current_price":50.445,"mark_ts":"2026-12-02T20:35:00.052104+00:00","mark_basis":"nbbo_mid","mark_bid":50.43,"mark_ask":50.46,"unrealized_pnl":40.63000000000001,"unrealized_pct":2.4263959390862953}]}
+{"provider":"model_4","open_positions":[]}
