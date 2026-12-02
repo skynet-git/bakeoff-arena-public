@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[{"shadow_fill_id":18179,"entry_ts":"2026-12-02T12:11:08.320158","symbol":"SMMT","direction":"LONG","entry_price":27.09,"shares":56,"notional":1517.04,"invalidation":26.49,"take_profit_price":null,"take_profit_trailing_pct":0.8,"decision_id":262657,"stop_unguarded":false,"current_price":27.095,"mark_ts":"2026-12-02T17:15:13.744326+00:00","mark_basis":"nbbo_mid","mark_bid":27.08,"mark_ask":27.11,"unrealized_pnl":0.2799999999999443,"unrealized_pct":0.01845699520117758}]}
+{"provider":"model_2","open_positions":[]}
