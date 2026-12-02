@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[]}
+{"provider":"model_5","open_positions":[{"shadow_fill_id":17790,"entry_ts":"2026-12-02T09:31:37.243160","symbol":"LFTO","direction":"LONG","entry_price":24.83,"shares":100,"notional":2483.0,"invalidation":24.65,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":257353,"stop_unguarded":false,"current_price":25.58,"mark_ts":"2026-12-02T14:35:14.113890+00:00","mark_basis":"nbbo_mid","mark_bid":25.5,"mark_ask":25.66,"unrealized_pnl":75.0,"unrealized_pct":3.020539669754329}]}
