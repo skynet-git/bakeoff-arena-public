@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[]}
+{"provider":"model_2","open_positions":[{"shadow_fill_id":17872,"entry_ts":"2026-12-02T09:54:07.817842","symbol":"AGI","direction":"SHORT","entry_price":28.33,"shares":93,"notional":2634.69,"invalidation":28.51,"take_profit_price":null,"take_profit_trailing_pct":0.45,"decision_id":257830,"stop_unguarded":false,"current_price":28.335,"mark_ts":"2026-12-02T15:00:12.160416+00:00","mark_basis":"nbbo_mid","mark_bid":28.33,"mark_ask":28.34,"unrealized_pnl":-0.4650000000002379,"unrealized_pct":-0.0176491351923846}]}
