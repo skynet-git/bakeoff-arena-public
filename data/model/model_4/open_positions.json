@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[]}
+{"provider":"model_4","open_positions":[{"shadow_fill_id":17806,"entry_ts":"2026-12-02T09:33:01.531783","symbol":"MRVL","direction":"LONG","entry_price":149.87,"shares":28,"notional":4196.360000000001,"invalidation":146.5,"take_profit_price":153.5,"take_profit_trailing_pct":null,"decision_id":257452,"stop_unguarded":false,"current_price":153.065,"mark_ts":"2026-12-02T14:40:12.624710+00:00","mark_basis":"nbbo_mid","mark_bid":153.0,"mark_ask":153.13,"unrealized_pnl":89.45999999999981,"unrealized_pct":2.1318476012544156}]}
