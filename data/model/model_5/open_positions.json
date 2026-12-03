@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":19112,"entry_ts":"2026-12-03T15:41:03.071742","symbol":"MDB","direction":"SHORT","entry_price":260.39,"shares":5,"notional":1301.9499999999998,"invalidation":261.38,"take_profit_price":258.05,"take_profit_trailing_pct":null,"decision_id":279154,"stop_unguarded":false,"current_price":259.865,"mark_ts":"2026-12-03T20:50:17.381833+00:00","mark_basis":"nbbo_mid","mark_bid":259.75,"mark_ask":259.98,"unrealized_pnl":2.6249999999998863,"unrealized_pct":0.20162064595413703}]}
+{"provider":"model_5","open_positions":[]}
