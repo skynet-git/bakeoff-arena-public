@@ -1,1 +1,1 @@
-{"provider":"model_5","trades":[]}
+{"provider":"model_5","trades":[{"entry_ts":"2026-12-03T09:32:15.117042","exit_ts":"2026-12-03T09:32:45.877581","symbol":"MSTR","direction":"SHORT","shares":34,"entry_price":72.87,"exit_price":71.89,"exit_reason":"TP","pnl_dollars":33.32,"pnl_pct":1.3448607108549526,"hold_seconds":30,"notional":2477.58,"decision_id":267942,"flip_to_fill_id":null,"shadow_fill_id":18452,"tp_trailing_pct":null}]}
