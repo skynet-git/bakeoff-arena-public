@@ -1,1 +1,1 @@
-{"provider":"model_3","n_trades":1,"win_rate":1.0,"avg_win":412.8,"avg_loss":0.0,"profit_factor":null,"expectancy":412.8,"max_drawdown":0.0,"sharpe":null,"total_pnl":412.8,"best_trade":412.8,"worst_trade":412.8,"avg_hold_minutes":1.5}
+{"provider":"model_3","n_trades":2,"win_rate":1.0,"avg_win":523.36,"avg_loss":0.0,"profit_factor":null,"expectancy":523.36,"max_drawdown":0.0,"sharpe":3.347244980117507,"total_pnl":1046.72,"best_trade":633.92,"worst_trade":412.8,"avg_hold_minutes":6.041666666666667}
