@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[{"shadow_fill_id":18627,"entry_ts":"2026-12-03T10:50:53.759133","symbol":"NET","direction":"LONG","entry_price":378.88,"shares":52,"notional":19701.76,"invalidation":374.29,"take_profit_price":385.75,"take_profit_trailing_pct":null,"decision_id":270037,"stop_unguarded":false,"current_price":378.865,"mark_ts":"2026-12-03T16:00:07.843380+00:00","mark_basis":"nbbo_mid","mark_bid":378.62,"mark_ask":379.11,"unrealized_pnl":-0.7799999999992906,"unrealized_pct":-0.003959037162158561}]}
+{"provider":"model_2","open_positions":[]}
