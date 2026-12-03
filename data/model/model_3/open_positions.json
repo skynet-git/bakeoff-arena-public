@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[]}
+{"provider":"model_3","open_positions":[{"shadow_fill_id":18913,"entry_ts":"2026-12-03T13:32:50.506359","symbol":"REF","direction":"SHORT","entry_price":18.05,"shares":1246,"notional":22490.3,"invalidation":18.12,"take_profit_price":17.82,"take_profit_trailing_pct":null,"decision_id":275801,"stop_unguarded":false,"current_price":18.015,"mark_ts":"2026-12-03T18:35:14.922944+00:00","mark_basis":"nbbo_mid","mark_bid":18.01,"mark_ask":18.02,"unrealized_pnl":43.61000000000018,"unrealized_pct":0.19390581717451602}]}
