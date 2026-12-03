@@ -1,1 +1,1 @@
-{"provider":"model_1","days":[{"day":"2026-12-03","weekday":"Thu","n_trades":23,"fees_booked":true,"trades_unbooked":0,"pnl_usd":-100.87,"token_usd":-0.3,"comm_usd":-13.17,"ecn_usd":46.0,"net_usd":-68.33}]}
+{"provider":"model_1","days":[{"day":"2026-12-03","weekday":"Thu","n_trades":24,"fees_booked":true,"trades_unbooked":0,"pnl_usd":-330.45,"token_usd":-0.31,"comm_usd":-13.25,"ecn_usd":46.0,"net_usd":-298.01}]}
