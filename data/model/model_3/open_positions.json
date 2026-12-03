@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":18949,"entry_ts":"2026-12-03T13:38:12.854381","symbol":"OTEX","direction":"LONG","entry_price":23.12,"shares":583,"notional":13478.960000000001,"invalidation":23.06,"take_profit_price":23.24,"take_profit_trailing_pct":null,"decision_id":275999,"stop_unguarded":false,"current_price":23.229999999999997,"mark_ts":"2026-12-03T18:50:15.456759+00:00","mark_basis":"nbbo_mid","mark_bid":23.22,"mark_ask":23.24,"unrealized_pnl":64.1299999999976,"unrealized_pct":0.4757785467127849}]}
+{"provider":"model_3","open_positions":[]}
