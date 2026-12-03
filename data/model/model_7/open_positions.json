@@ -1,1 +1,1 @@
-{"provider":"model_7","open_positions":[{"shadow_fill_id":19055,"entry_ts":"2026-12-03T14:48:43.551166","symbol":"PLGO","direction":"LONG","entry_price":26.77,"shares":354,"notional":9476.58,"invalidation":26.71,"take_profit_price":26.9,"take_profit_trailing_pct":null,"decision_id":278186,"stop_unguarded":false,"current_price":26.78,"mark_ts":"2026-12-03T20:00:19.212222+00:00","mark_basis":"nbbo_mid","mark_bid":26.77,"mark_ask":26.79,"unrealized_pnl":3.5400000000005534,"unrealized_pct":0.03735524841240778}]}
+{"provider":"model_7","open_positions":[]}
