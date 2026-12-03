@@ -1,1 +1,1 @@
-{"provider":"model_7","open_positions":[{"shadow_fill_id":18519,"entry_ts":"2026-12-03T10:04:08.940120","symbol":"IONQ","direction":"LONG","entry_price":32.4,"shares":447,"notional":14482.8,"invalidation":31.98,"take_profit_price":33.49,"take_profit_trailing_pct":null,"decision_id":268373,"stop_unguarded":false,"current_price":33.36,"mark_ts":"2026-12-03T15:25:15.864063+00:00","mark_basis":"nbbo_mid","mark_bid":33.35,"mark_ask":33.37,"unrealized_pnl":429.1200000000004,"unrealized_pct":2.962962962962966}]}
+{"provider":"model_7","open_positions":[]}
