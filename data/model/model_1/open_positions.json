@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[{"shadow_fill_id":18691,"entry_ts":"2026-12-03T11:31:42.333245","symbol":"JMKE","direction":"SHORT","entry_price":19.16,"shares":78,"notional":1494.48,"invalidation":19.307,"take_profit_price":18.896,"take_profit_trailing_pct":null,"decision_id":271409,"stop_unguarded":false,"current_price":19.270000000000003,"mark_ts":"2026-12-03T17:00:13.580436+00:00","mark_basis":"nbbo_mid","mark_bid":19.26,"mark_ask":19.28,"unrealized_pnl":-8.580000000000233,"unrealized_pct":-0.5741127348643161}]}
+{"provider":"model_1","open_positions":[]}
