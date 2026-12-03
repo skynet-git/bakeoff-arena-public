@@ -1,1 +1,1 @@
-{"provider":"model_5","n_trades":1,"win_rate":1.0,"avg_win":33.32,"avg_loss":0.0,"profit_factor":null,"expectancy":33.32,"max_drawdown":0.0,"sharpe":null,"total_pnl":33.32,"best_trade":33.32,"worst_trade":33.32,"avg_hold_minutes":0.5}
+{"provider":"model_5","n_trades":4,"win_rate":0.25,"avg_win":33.32,"avg_loss":-78.12,"profit_factor":0.14217443249701314,"expectancy":-50.26,"max_drawdown":-234.35999999999999,"sharpe":-0.564238026344288,"total_pnl":-201.04,"best_trade":33.32,"worst_trade":-175.78,"avg_hold_minutes":0.5833333333333334}
