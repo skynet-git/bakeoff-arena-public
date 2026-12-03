@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":18591,"entry_ts":"2026-12-03T10:35:54.115336","symbol":"FFIV","direction":"LONG","entry_price":383.06,"shares":9,"notional":3447.54,"invalidation":379.71,"take_profit_price":391.14,"take_profit_trailing_pct":null,"decision_id":269262,"stop_unguarded":false,"current_price":388.985,"mark_ts":"2026-12-03T16:15:09.827500+00:00","mark_basis":"nbbo_mid","mark_bid":388.73,"mark_ask":389.24,"unrealized_pnl":53.3250000000001,"unrealized_pct":1.5467550775335486}]}
+{"provider":"model_5","open_positions":[]}
