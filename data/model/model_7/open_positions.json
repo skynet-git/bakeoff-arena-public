@@ -1,1 +1,1 @@
-{"provider":"model_7","open_positions":[{"shadow_fill_id":19025,"entry_ts":"2026-12-03T14:13:42.301804","symbol":"IBM","direction":"LONG","entry_price":273.74,"shares":31,"notional":8485.94,"invalidation":272.81,"take_profit_price":275.69,"take_profit_trailing_pct":null,"decision_id":277113,"stop_unguarded":false,"current_price":274.44,"mark_ts":"2026-12-03T19:40:17.669625+00:00","mark_basis":"nbbo_mid","mark_bid":274.4,"mark_ask":274.48,"unrealized_pnl":21.699999999999648,"unrealized_pct":0.25571710382114}]}
+{"provider":"model_7","open_positions":[]}
