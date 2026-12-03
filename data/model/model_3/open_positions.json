@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":18666,"entry_ts":"2026-12-03T11:06:42.127806","symbol":"NTSK","direction":"LONG","entry_price":36.65,"shares":68,"notional":2492.2,"invalidation":36.19,"take_profit_price":37.87,"take_profit_trailing_pct":null,"decision_id":270680,"stop_unguarded":false,"current_price":36.815,"mark_ts":"2026-12-03T16:20:12.299285+00:00","mark_basis":"nbbo_mid","mark_bid":36.8,"mark_ask":36.83,"unrealized_pnl":11.219999999999942,"unrealized_pct":0.4502046384720304}]}
+{"provider":"model_3","open_positions":[]}
