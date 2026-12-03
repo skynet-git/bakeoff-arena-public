@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[]}
+{"provider":"model_5","open_positions":[{"shadow_fill_id":18740,"entry_ts":"2026-12-03T11:56:37.306022","symbol":"TENB","direction":"LONG","entry_price":56.26,"shares":355,"notional":19972.3,"invalidation":55.78,"take_profit_price":57.16,"take_profit_trailing_pct":null,"decision_id":272369,"stop_unguarded":false,"current_price":56.135000000000005,"mark_ts":"2026-12-03T17:00:07.277337+00:00","mark_basis":"nbbo_mid","mark_bid":56.1,"mark_ask":56.17,"unrealized_pnl":-44.37499999999748,"unrealized_pct":-0.22218272307144132}]}
