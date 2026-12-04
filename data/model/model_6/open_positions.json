@@ -1,1 +1,1 @@
-{"provider":"model_6","open_positions":[]}
+{"provider":"model_6","open_positions":[{"shadow_fill_id":19177,"entry_ts":"2026-12-04T10:00:54.108960","symbol":"EBC","direction":"SHORT","entry_price":20.92,"shares":280,"notional":5857.6,"invalidation":20.9927,"take_profit_price":20.7746,"take_profit_trailing_pct":null,"decision_id":279871,"stop_unguarded":false,"current_price":20.875,"mark_ts":"2026-12-04T15:04:54.770748+00:00","mark_basis":"nbbo_mid","mark_bid":20.87,"mark_ask":20.88,"unrealized_pnl":12.600000000000477,"unrealized_pct":0.2151051625239087}]}
