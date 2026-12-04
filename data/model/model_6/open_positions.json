@@ -1,1 +1,1 @@
-{"provider":"model_6","open_positions":[]}
+{"provider":"model_6","open_positions":[{"shadow_fill_id":19146,"entry_ts":"2026-12-04T09:36:20.991480","symbol":"ARM","direction":"SHORT","entry_price":161.69,"shares":117,"notional":18917.73,"invalidation":162.63,"take_profit_price":158.07,"take_profit_trailing_pct":null,"decision_id":279641,"stop_unguarded":false,"current_price":161.215,"mark_ts":"2026-12-04T14:40:16.283410+00:00","mark_basis":"nbbo_mid","mark_bid":161.08,"mark_ask":161.35,"unrealized_pnl":55.574999999999335,"unrealized_pct":0.2937720329024642}]}
