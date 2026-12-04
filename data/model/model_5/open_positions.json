@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[]}
+{"provider":"model_5","open_positions":[{"shadow_fill_id":19408,"entry_ts":"2026-12-04T14:22:08.661575","symbol":"WLTH","direction":"SHORT","entry_price":10.1,"shares":49,"notional":494.9,"invalidation":10.18,"take_profit_price":9.97,"take_profit_trailing_pct":null,"decision_id":284876,"stop_unguarded":false,"current_price":10.120000000000001,"mark_ts":"2026-12-04T19:24:12.026008+00:00","mark_basis":"nbbo_mid","mark_bid":10.11,"mark_ask":10.13,"unrealized_pnl":-0.9800000000000662,"unrealized_pct":-0.19801980198021138}]}

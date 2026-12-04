@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[]}
+{"provider":"model_2","open_positions":[{"shadow_fill_id":19407,"entry_ts":"2026-12-04T14:21:09.455019","symbol":"GWRE","direction":"SHORT","entry_price":138.38,"shares":59,"notional":8164.42,"invalidation":139.29,"take_profit_price":136.64,"take_profit_trailing_pct":null,"decision_id":284874,"stop_unguarded":false,"current_price":138.115,"mark_ts":"2026-12-04T19:25:10.998770+00:00","mark_basis":"nbbo_mid","mark_bid":137.83,"mark_ask":138.4,"unrealized_pnl":15.634999999999195,"unrealized_pct":0.1915016620898875}]}
