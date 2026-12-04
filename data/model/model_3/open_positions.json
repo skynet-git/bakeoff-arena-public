@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":19144,"entry_ts":"2026-12-04T09:35:37.040357","symbol":"CRCL","direction":"SHORT","entry_price":45.23,"shares":350,"notional":15830.499999999998,"invalidation":45.73,"take_profit_price":44.15,"take_profit_trailing_pct":null,"decision_id":279623,"stop_unguarded":false,"current_price":44.33,"mark_ts":"2026-12-04T14:45:15.422615+00:00","mark_basis":"nbbo_mid","mark_bid":44.3,"mark_ask":44.36,"unrealized_pnl":314.9999999999995,"unrealized_pct":1.9898297590095042}]}
+{"provider":"model_3","open_positions":[]}
