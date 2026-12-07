@@ -1,1 +1,1 @@
-{"provider":"model_4","trades":[]}
+{"provider":"model_4","trades":[{"entry_ts":"2026-12-07T09:31:33.693997","exit_ts":"2026-12-07T09:32:18.793997","symbol":"TSLA","direction":"LONG","shares":13,"entry_price":362.71,"exit_price":360.09,"exit_reason":"STOP","pnl_dollars":-34.06,"pnl_pct":-0.7223401615615794,"hold_seconds":45,"notional":4715.23,"decision_id":286256,"flip_to_fill_id":null,"shadow_fill_id":19481,"tp_trailing_pct":null}]}
