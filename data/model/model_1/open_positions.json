@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[]}
+{"provider":"model_1","open_positions":[{"shadow_fill_id":19515,"entry_ts":"2026-12-07T09:34:00.567618","symbol":"RGTI","direction":"LONG","entry_price":10.85,"shares":184,"notional":1996.3999999999999,"invalidation":10.6,"take_profit_price":11.1,"take_profit_trailing_pct":null,"decision_id":286362,"stop_unguarded":false,"current_price":11.024999999999999,"mark_ts":"2026-12-07T14:40:20.893235+00:00","mark_basis":"nbbo_mid","mark_bid":11.02,"mark_ask":11.03,"unrealized_pnl":32.199999999999804,"unrealized_pct":1.6129032258064417}]}
