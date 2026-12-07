@@ -1,1 +1,1 @@
-{"provider":"model_6","open_positions":[{"shadow_fill_id":20054,"entry_ts":"2026-12-07T15:33:17.274844","symbol":"BHF","direction":"LONG","entry_price":35.64,"shares":280,"notional":9979.2,"invalidation":35.5,"take_profit_price":36.0,"take_profit_trailing_pct":null,"decision_id":295342,"stop_unguarded":false,"current_price":35.67,"mark_ts":"2026-12-07T20:35:14.893474+00:00","mark_basis":"nbbo_mid","mark_bid":35.64,"mark_ask":35.7,"unrealized_pnl":8.400000000000318,"unrealized_pct":0.08417508417508736}]}
+{"provider":"model_6","open_positions":[]}
