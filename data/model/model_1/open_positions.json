@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[]}
+{"provider":"model_1","open_positions":[{"shadow_fill_id":19705,"entry_ts":"2026-12-07T11:01:49.892931","symbol":"TSLA","direction":"LONG","entry_price":366.09,"shares":1,"notional":366.09,"invalidation":363.0,"take_profit_price":371.6,"take_profit_trailing_pct":null,"decision_id":288741,"stop_unguarded":false,"current_price":366.645,"mark_ts":"2026-12-07T16:05:13.100318+00:00","mark_basis":"nbbo_mid","mark_bid":366.6,"mark_ask":366.69,"unrealized_pnl":0.5550000000000068,"unrealized_pct":0.15160206506596927}]}
