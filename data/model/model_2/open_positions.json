@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[]}
+{"provider":"model_2","open_positions":[{"shadow_fill_id":19733,"entry_ts":"2026-12-07T11:07:08.769555","symbol":"BKV","direction":"LONG","entry_price":12.96,"shares":578,"notional":7490.88,"invalidation":12.74,"take_profit_price":13.35,"take_profit_trailing_pct":null,"decision_id":288914,"stop_unguarded":false,"current_price":12.945,"mark_ts":"2026-12-07T16:10:06.822594+00:00","mark_basis":"nbbo_mid","mark_bid":12.94,"mark_ask":12.95,"unrealized_pnl":-8.670000000000329,"unrealized_pct":-0.11574074074074511}]}
