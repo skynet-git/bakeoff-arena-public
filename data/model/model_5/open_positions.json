@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":19855,"entry_ts":"2026-12-07T12:40:04.016867","symbol":"PBLS","direction":"LONG","entry_price":37.07,"shares":53,"notional":1964.71,"invalidation":36.65,"take_profit_price":37.8,"take_profit_trailing_pct":null,"decision_id":291401,"stop_unguarded":false,"current_price":37.065,"mark_ts":"2026-12-07T17:49:49.955522+00:00","mark_basis":"nbbo_mid","mark_bid":37.04,"mark_ask":37.09,"unrealized_pnl":-0.26500000000013557,"unrealized_pct":-0.013487995683848281}]}
+{"provider":"model_5","open_positions":[]}
