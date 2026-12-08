@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":20563,"entry_ts":"2026-12-08T13:36:37.484594","symbol":"THO","direction":"LONG","entry_price":67.38,"shares":27,"notional":1819.2599999999998,"invalidation":66.45,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":303763,"stop_unguarded":false,"current_price":67.25999999999999,"mark_ts":"2026-12-08T18:50:07.230696+00:00","mark_basis":"nbbo_mid","mark_bid":67.19,"mark_ask":67.33,"unrealized_pnl":-3.240000000000123,"unrealized_pct":-0.17809439002672095}]}
+{"provider":"model_5","open_positions":[]}
