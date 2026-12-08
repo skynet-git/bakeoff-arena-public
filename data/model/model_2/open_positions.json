@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[{"shadow_fill_id":20590,"entry_ts":"2026-12-08T13:58:05.817888","symbol":"OPCH","direction":"SHORT","entry_price":31.54,"shares":125,"notional":3942.5,"invalidation":31.56,"take_profit_price":31.47,"take_profit_trailing_pct":null,"decision_id":304504,"stop_unguarded":false,"current_price":31.545,"mark_ts":"2026-12-08T19:14:55.172825+00:00","mark_basis":"nbbo_mid","mark_bid":31.54,"mark_ask":31.55,"unrealized_pnl":-0.6250000000003197,"unrealized_pct":-0.01585288522511908}]}
+{"provider":"model_2","open_positions":[]}
