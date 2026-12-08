@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[{"shadow_fill_id":20774,"entry_ts":"2026-12-08T15:52:08.283458","symbol":"MPLX","direction":"LONG","entry_price":59.2,"shares":379,"notional":22436.8,"invalidation":59.1,"take_profit_price":59.3,"take_profit_trailing_pct":null,"decision_id":307407,"stop_unguarded":false,"current_price":59.114999999999995,"mark_ts":"2026-12-08T20:55:15.437541+00:00","mark_basis":"nbbo_mid","mark_bid":59.11,"mark_ask":59.12,"unrealized_pnl":-32.215000000003016,"unrealized_pct":-0.14358108108109452}]}
+{"provider":"model_1","open_positions":[]}
