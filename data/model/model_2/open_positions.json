@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[{"shadow_fill_id":20424,"entry_ts":"2026-12-08T12:08:22.006301","symbol":"TOL","direction":"LONG","entry_price":138.27,"shares":43,"notional":5945.610000000001,"invalidation":136.75,"take_profit_price":null,"take_profit_trailing_pct":0.8,"decision_id":300498,"stop_unguarded":false,"current_price":137.92000000000002,"mark_ts":"2026-12-08T17:15:01.485563+00:00","mark_basis":"nbbo_mid","mark_bid":137.8,"mark_ask":138.04,"unrealized_pnl":-15.049999999999756,"unrealized_pct":-0.25312793809213446}]}
+{"provider":"model_2","open_positions":[]}
