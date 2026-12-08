@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[]}
+{"provider":"model_4","open_positions":[{"shadow_fill_id":20076,"entry_ts":"2026-12-08T09:32:13.676027","symbol":"LTH","direction":"LONG","entry_price":46.22,"shares":109,"notional":5037.98,"invalidation":45.55,"take_profit_price":47.2,"take_profit_trailing_pct":null,"decision_id":295670,"stop_unguarded":false,"current_price":46.09,"mark_ts":"2026-12-08T14:35:10.081794+00:00","mark_basis":"nbbo_mid","mark_bid":46.0,"mark_ask":46.18,"unrealized_pnl":-14.169999999999504,"unrealized_pct":-0.2812635222847154}]}
