@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[]}
+{"provider":"model_2","open_positions":[{"shadow_fill_id":20145,"entry_ts":"2026-12-08T09:59:48.782343","symbol":"SCHW","direction":"LONG","entry_price":92.56,"shares":74,"notional":6849.4400000000005,"invalidation":91.65,"take_profit_price":null,"take_profit_trailing_pct":0.6,"decision_id":296226,"stop_unguarded":false,"current_price":92.815,"mark_ts":"2026-12-08T15:05:14.694556+00:00","mark_basis":"nbbo_mid","mark_bid":92.76,"mark_ask":92.87,"unrealized_pnl":18.869999999999663,"unrealized_pct":0.2754969749351722}]}
