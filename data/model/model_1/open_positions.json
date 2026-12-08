@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[{"shadow_fill_id":20074,"entry_ts":"2026-12-08T09:31:49.795614","symbol":"ALH","direction":"LONG","entry_price":25.7,"shares":69,"notional":1773.3,"invalidation":25.6,"take_profit_price":25.9,"take_profit_trailing_pct":null,"decision_id":295667,"stop_unguarded":false,"current_price":25.875,"mark_ts":"2026-12-08T14:40:12.336834+00:00","mark_basis":"nbbo_mid","mark_bid":25.85,"mark_ask":25.9,"unrealized_pnl":12.075000000000049,"unrealized_pct":0.6809338521400806}]}
+{"provider":"model_1","open_positions":[]}
