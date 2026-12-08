@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[]}
+{"provider":"model_5","open_positions":[{"shadow_fill_id":20694,"entry_ts":"2026-12-08T15:02:32.066346","symbol":"COGT","direction":"LONG","entry_price":26.01,"shares":180,"notional":4681.8,"invalidation":25.85,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":306428,"stop_unguarded":false,"current_price":26.049999999999997,"mark_ts":"2026-12-08T20:05:11.992796+00:00","mark_basis":"nbbo_mid","mark_bid":26.04,"mark_ask":26.06,"unrealized_pnl":7.199999999999207,"unrealized_pct":0.15378700499806072}]}
