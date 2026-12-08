@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[]}
+{"provider":"model_1","open_positions":[{"shadow_fill_id":20133,"entry_ts":"2026-12-08T09:45:37.148350","symbol":"UL","direction":"LONG","entry_price":66.98,"shares":6,"notional":401.88,"invalidation":66.95,"take_profit_price":67.15,"take_profit_trailing_pct":null,"decision_id":296035,"stop_unguarded":false,"current_price":67.025,"mark_ts":"2026-12-08T14:50:11.736644+00:00","mark_basis":"nbbo_mid","mark_bid":67.02,"mark_ask":67.03,"unrealized_pnl":0.27000000000001023,"unrealized_pct":0.06718423409973381}]}
