@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[]}
+{"provider":"model_5","open_positions":[{"shadow_fill_id":20786,"entry_ts":"2026-12-09T09:33:22.452786","symbol":"SAIL","direction":"LONG","entry_price":24.38,"shares":179,"notional":4364.0199999999995,"invalidation":24.2,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":307481,"stop_unguarded":false,"current_price":24.565,"mark_ts":"2026-12-09T14:35:15.733164+00:00","mark_basis":"nbbo_mid","mark_bid":24.53,"mark_ask":24.6,"unrealized_pnl":33.11500000000041,"unrealized_pct":0.7588187038556288}]}
