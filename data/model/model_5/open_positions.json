@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":21303,"entry_ts":"2026-12-09T14:31:57.790585","symbol":"CHWY","direction":"SHORT","entry_price":26.08,"shares":33,"notional":860.64,"invalidation":26.45,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":313666,"stop_unguarded":false,"current_price":26.015,"mark_ts":"2026-12-09T19:45:13.617578+00:00","mark_basis":"nbbo_mid","mark_bid":26.01,"mark_ask":26.02,"unrealized_pnl":2.144999999999925,"unrealized_pct":0.24923312883434712}]}
+{"provider":"model_5","open_positions":[]}
