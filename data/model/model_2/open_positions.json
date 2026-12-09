@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[{"shadow_fill_id":21066,"entry_ts":"2026-12-09T11:07:19.839842","symbol":"DNTH","direction":"SHORT","entry_price":93.69,"shares":52,"notional":4871.88,"invalidation":95.15,"take_profit_price":90.8,"take_profit_trailing_pct":null,"decision_id":309925,"stop_unguarded":false,"current_price":91.93,"mark_ts":"2026-12-09T16:19:50.516900+00:00","mark_basis":"nbbo_mid","mark_bid":91.61,"mark_ask":92.25,"unrealized_pnl":91.51999999999953,"unrealized_pct":1.878535596114837}]}
+{"provider":"model_2","open_positions":[]}
