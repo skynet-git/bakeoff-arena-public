@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[{"shadow_fill_id":21332,"entry_ts":"2026-12-09T15:02:22.364037","symbol":"LULU","direction":"LONG","entry_price":98.2,"shares":10,"notional":982.0,"invalidation":97.69,"take_profit_price":98.45,"take_profit_trailing_pct":null,"decision_id":314006,"stop_unguarded":false,"current_price":98.045,"mark_ts":"2026-12-09T20:10:14.739291+00:00","mark_basis":"nbbo_mid","mark_bid":97.98,"mark_ask":98.11,"unrealized_pnl":-1.5500000000000114,"unrealized_pct":-0.15784114052953274}]}
+{"provider":"model_4","open_positions":[]}
