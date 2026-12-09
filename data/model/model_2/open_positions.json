@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[]}
+{"provider":"model_2","open_positions":[{"shadow_fill_id":21334,"entry_ts":"2026-12-09T15:02:40.251816","symbol":"MBX","direction":"SHORT","entry_price":79.0,"shares":39,"notional":3081.0,"invalidation":80.35,"take_profit_price":76.4,"take_profit_trailing_pct":null,"decision_id":314010,"stop_unguarded":false,"current_price":79.3,"mark_ts":"2026-12-09T20:05:07.786477+00:00","mark_basis":"nbbo_mid","mark_bid":79.13,"mark_ask":79.47,"unrealized_pnl":-11.69999999999989,"unrealized_pct":-0.37974683544303434}]}
