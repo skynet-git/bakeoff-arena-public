@@ -1,1 +1,1 @@
-{"provider":"model_6","open_positions":[{"shadow_fill_id":21018,"entry_ts":"2026-12-09T10:45:03.555063","symbol":"GME","direction":"LONG","entry_price":26.2,"shares":19,"notional":497.8,"invalidation":25.9,"take_profit_price":26.55,"take_profit_trailing_pct":null,"decision_id":309388,"stop_unguarded":false,"current_price":26.09,"mark_ts":"2026-12-09T16:00:13.836434+00:00","mark_basis":"nbbo_mid","mark_bid":26.07,"mark_ask":26.11,"unrealized_pnl":-2.089999999999989,"unrealized_pct":-0.4198473282442727}]}
+{"provider":"model_6","open_positions":[]}
