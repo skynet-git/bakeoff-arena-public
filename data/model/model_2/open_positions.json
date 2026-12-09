@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[]}
+{"provider":"model_2","open_positions":[{"shadow_fill_id":21294,"entry_ts":"2026-12-09T14:23:34.628458","symbol":"VKTX","direction":"SHORT","entry_price":33.27,"shares":147,"notional":4890.6900000000005,"invalidation":33.68,"take_profit_price":32.35,"take_profit_trailing_pct":null,"decision_id":313561,"stop_unguarded":false,"current_price":33.165,"mark_ts":"2026-12-09T19:30:16.563037+00:00","mark_basis":"nbbo_mid","mark_bid":33.11,"mark_ask":33.22,"unrealized_pnl":15.435000000000585,"unrealized_pct":0.31559963931470986}]}
