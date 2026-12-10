@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[{"shadow_fill_id":21448,"entry_ts":"2026-12-10T09:53:00.447367","symbol":"DAKT","direction":"LONG","entry_price":15.59,"shares":444,"notional":6921.96,"invalidation":15.35,"take_profit_price":16.4,"take_profit_trailing_pct":null,"decision_id":315002,"stop_unguarded":false,"current_price":15.705,"mark_ts":"2026-12-10T14:55:01.591157+00:00","mark_basis":"nbbo_mid","mark_bid":15.61,"mark_ask":15.8,"unrealized_pnl":51.060000000000095,"unrealized_pct":0.7376523412443887}]}
+{"provider":"model_2","open_positions":[]}
