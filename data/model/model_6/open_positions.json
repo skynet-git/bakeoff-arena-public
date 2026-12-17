@@ -1,1 +1,1 @@
-{"provider":"model_6","open_positions":[{"shadow_fill_id":21505,"entry_ts":"2026-12-10T10:06:26.780183","symbol":"NAVN","direction":"LONG","entry_price":32.44,"shares":276,"notional":8953.439999999999,"invalidation":32.1,"take_profit_price":32.95,"take_profit_trailing_pct":null,"decision_id":315323,"stop_unguarded":false,"current_price":32.69,"mark_ts":"2026-12-10T15:10:11.384409+00:00","mark_basis":"nbbo_mid","mark_bid":32.65,"mark_ask":32.73,"unrealized_pnl":69.0,"unrealized_pct":0.7706535141800247}]}
+{"provider":"model_6","open_positions":[]}
