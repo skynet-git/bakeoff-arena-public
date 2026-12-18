@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[]}
+{"provider":"model_4","open_positions":[{"shadow_fill_id":24992,"entry_ts":"2026-12-18T09:42:12.706037","symbol":"WGO","direction":"LONG","entry_price":22.37,"shares":144,"notional":3221.28,"invalidation":21.5,"take_profit_price":22.75,"take_profit_trailing_pct":null,"decision_id":380260,"stop_unguarded":false,"current_price":21.785,"mark_ts":"2026-12-18T14:45:14.790195+00:00","mark_basis":"nbbo_mid","mark_bid":21.67,"mark_ask":21.9,"unrealized_pnl":-84.24000000000012,"unrealized_pct":-2.615109521680826}]}
