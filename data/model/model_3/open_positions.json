@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":24999,"entry_ts":"2026-12-18T09:44:38.311663","symbol":"RDY","direction":"LONG","entry_price":14.84,"shares":119,"notional":1765.96,"invalidation":14.74,"take_profit_price":15.05,"take_profit_trailing_pct":null,"decision_id":380310,"stop_unguarded":false,"current_price":14.805,"mark_ts":"2026-12-18T14:50:19.669959+00:00","mark_basis":"nbbo_mid","mark_bid":14.8,"mark_ask":14.81,"unrealized_pnl":-4.165000000000017,"unrealized_pct":-0.23584905660377453}]}
+{"provider":"model_3","open_positions":[]}
