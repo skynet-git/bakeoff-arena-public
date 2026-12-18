@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[]}
+{"provider":"model_3","open_positions":[{"shadow_fill_id":25006,"entry_ts":"2026-12-18T09:56:23.116018","symbol":"MRNA","direction":"LONG","entry_price":227.91,"shares":11,"notional":2507.0099999999998,"invalidation":225.5,"take_profit_price":234.0,"take_profit_trailing_pct":null,"decision_id":380369,"stop_unguarded":false,"current_price":229.64,"mark_ts":"2026-12-18T15:00:22.506594+00:00","mark_basis":"nbbo_mid","mark_bid":229.49,"mark_ask":229.79,"unrealized_pnl":19.029999999999887,"unrealized_pct":0.7590715633364004}]}

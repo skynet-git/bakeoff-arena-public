@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[]}
+{"provider":"model_5","open_positions":[{"shadow_fill_id":25002,"entry_ts":"2026-12-18T09:54:10.408892","symbol":"WFC","direction":"LONG","entry_price":78.09,"shares":36,"notional":2811.2400000000002,"invalidation":77.8,"take_profit_price":null,"take_profit_trailing_pct":0.3,"decision_id":380361,"stop_unguarded":false,"current_price":78.2,"mark_ts":"2026-12-18T15:00:22.506594+00:00","mark_basis":"nbbo_mid","mark_bid":78.18,"mark_ask":78.22,"unrealized_pnl":3.9599999999999795,"unrealized_pct":0.14086310667178822}]}

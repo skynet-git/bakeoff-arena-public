@@ -1,1 +1,1 @@
-{"provider":"model_6","open_positions":[{"shadow_fill_id":25001,"entry_ts":"2026-12-18T09:53:28.571021","symbol":"AZN","direction":"SHORT","entry_price":174.01,"shares":53,"notional":9222.529999999999,"invalidation":174.58,"take_profit_price":172.5,"take_profit_trailing_pct":null,"decision_id":380359,"stop_unguarded":false,"current_price":174.305,"mark_ts":"2026-12-18T14:55:17.688597+00:00","mark_basis":"nbbo_mid","mark_bid":174.28,"mark_ask":174.33,"unrealized_pnl":-15.635000000000844,"unrealized_pct":-0.16953048675364402}]}
+{"provider":"model_6","open_positions":[]}
