@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[]}
+{"provider":"model_4","open_positions":[{"shadow_fill_id":25020,"entry_ts":"2026-12-18T10:04:23.578794","symbol":"DRI","direction":"SHORT","entry_price":243.51,"shares":13,"notional":3165.63,"invalidation":244.15,"take_profit_price":240.3,"take_profit_trailing_pct":null,"decision_id":380494,"stop_unguarded":false,"current_price":243.95999999999998,"mark_ts":"2026-12-18T15:10:08.442461+00:00","mark_basis":"nbbo_mid","mark_bid":243.63,"mark_ask":244.29,"unrealized_pnl":-5.849999999999852,"unrealized_pct":-0.1847973389183149}]}
