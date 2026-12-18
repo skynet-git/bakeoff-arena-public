@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":25502,"entry_ts":"2026-12-18T15:25:01.784894","symbol":"PRAX","direction":"LONG","entry_price":315.8,"shares":4,"notional":1263.2,"invalidation":314.5,"take_profit_price":321.0,"take_profit_trailing_pct":null,"decision_id":393119,"stop_unguarded":false,"current_price":316.675,"mark_ts":"2026-12-18T20:30:17.170357+00:00","mark_basis":"nbbo_mid","mark_bid":316.11,"mark_ask":317.24,"unrealized_pnl":3.5,"unrealized_pct":0.2770740975300823}]}
+{"provider":"model_3","open_positions":[]}
