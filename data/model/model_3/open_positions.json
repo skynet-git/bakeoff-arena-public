@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[]}
+{"provider":"model_3","open_positions":[{"shadow_fill_id":25935,"entry_ts":"2026-12-22T09:32:23.361331","symbol":"AGLT","direction":"LONG","entry_price":15.83,"shares":258,"notional":4084.14,"invalidation":15.15,"take_profit_price":16.17,"take_profit_trailing_pct":null,"decision_id":400737,"stop_unguarded":false,"current_price":15.79,"mark_ts":"2026-12-22T14:35:18.509986+00:00","mark_basis":"nbbo_mid","mark_bid":15.76,"mark_ask":15.82,"unrealized_pnl":-10.320000000000238,"unrealized_pct":-0.2526847757422674}]}
