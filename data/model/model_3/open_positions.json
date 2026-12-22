@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":26457,"entry_ts":"2026-12-22T14:33:33.546827","symbol":"LEGN","direction":"LONG","entry_price":16.84,"shares":244,"notional":4108.96,"invalidation":16.37,"take_profit_price":17.31,"take_profit_trailing_pct":null,"decision_id":409408,"stop_unguarded":false,"current_price":16.795,"mark_ts":"2026-12-22T19:45:14.004009+00:00","mark_basis":"nbbo_mid","mark_bid":16.79,"mark_ask":16.8,"unrealized_pnl":-10.97999999999955,"unrealized_pct":-0.2672209026128156}]}
+{"provider":"model_3","open_positions":[]}
