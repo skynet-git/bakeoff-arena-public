@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":26431,"entry_ts":"2026-12-22T14:04:27.147233","symbol":"COHR","direction":"LONG","entry_price":247.38,"shares":16,"notional":3958.08,"invalidation":245.5,"take_profit_price":251.0,"take_profit_trailing_pct":null,"decision_id":408740,"stop_unguarded":false,"current_price":246.735,"mark_ts":"2026-12-22T19:25:16.415938+00:00","mark_basis":"nbbo_mid","mark_bid":246.69,"mark_ask":246.78,"unrealized_pnl":-10.319999999999709,"unrealized_pct":-0.2607324763521634}]}
+{"provider":"model_3","open_positions":[]}
