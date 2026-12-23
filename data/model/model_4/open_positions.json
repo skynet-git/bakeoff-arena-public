@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[{"shadow_fill_id":26821,"entry_ts":"2026-12-23T14:01:51.831806","symbol":"MP","direction":"SHORT","entry_price":44.57,"shares":64,"notional":2852.48,"invalidation":45.3,"take_profit_price":43.9,"take_profit_trailing_pct":null,"decision_id":416317,"stop_unguarded":false,"current_price":45.07,"mark_ts":"2026-12-23T19:10:18.447546+00:00","mark_basis":"nbbo_mid","mark_bid":45.06,"mark_ask":45.08,"unrealized_pnl":-32.0,"unrealized_pct":-1.121830827911151}]}
+{"provider":"model_4","open_positions":[]}
