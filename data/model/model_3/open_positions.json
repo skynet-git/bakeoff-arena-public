@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[]}
+{"provider":"model_3","open_positions":[{"shadow_fill_id":26622,"entry_ts":"2026-12-23T10:29:19.164494","symbol":"EGG","direction":"LONG","entry_price":12.27,"shares":195,"notional":2392.65,"invalidation":12.1,"take_profit_price":12.55,"take_profit_trailing_pct":null,"decision_id":411801,"stop_unguarded":false,"current_price":12.24,"mark_ts":"2026-12-23T15:30:18.757678+00:00","mark_basis":"last_trade","mark_bid":null,"mark_ask":null,"unrealized_pnl":-5.849999999999875,"unrealized_pct":-0.24449877750610727}]}
