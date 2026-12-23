@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[]}
+{"provider":"model_2","open_positions":[{"shadow_fill_id":26650,"entry_ts":"2026-12-23T10:36:24.540792","symbol":"HUBG","direction":"LONG","entry_price":16.51,"shares":228,"notional":3764.28,"invalidation":16.34,"take_profit_price":17.15,"take_profit_trailing_pct":null,"decision_id":411972,"stop_unguarded":false,"current_price":16.424999999999997,"mark_ts":"2026-12-23T15:40:14.946298+00:00","mark_basis":"nbbo_mid","mark_bid":16.4,"mark_ask":16.45,"unrealized_pnl":-19.380000000001004,"unrealized_pct":-0.5148394912174706}]}
