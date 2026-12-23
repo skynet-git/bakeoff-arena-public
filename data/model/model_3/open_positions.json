@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":26703,"entry_ts":"2026-12-23T11:29:20.772392","symbol":"CDNA","direction":"LONG","entry_price":78.72,"shares":30,"notional":2361.6,"invalidation":78.3,"take_profit_price":80.8,"take_profit_trailing_pct":null,"decision_id":413206,"stop_unguarded":false,"current_price":80.34,"mark_ts":"2026-12-23T17:15:17.524155+00:00","mark_basis":"nbbo_mid","mark_bid":80.2,"mark_ask":80.48,"unrealized_pnl":48.600000000000136,"unrealized_pct":2.0579268292682986}]}
+{"provider":"model_3","open_positions":[]}
