@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":27165,"entry_ts":"2026-12-24T12:07:16.504606","symbol":"HSAI","direction":"SHORT","entry_price":17.86,"shares":90,"notional":1607.3999999999999,"invalidation":18.1,"take_profit_price":17.45,"take_profit_trailing_pct":null,"decision_id":422418,"stop_unguarded":false,"current_price":17.925,"mark_ts":"2026-12-24T17:20:14.924534+00:00","mark_basis":"nbbo_mid","mark_bid":17.92,"mark_ask":17.93,"unrealized_pnl":-5.850000000000115,"unrealized_pct":-0.36394176931691646}]}
+{"provider":"model_3","open_positions":[]}
