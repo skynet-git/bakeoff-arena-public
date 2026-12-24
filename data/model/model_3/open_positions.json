@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":26980,"entry_ts":"2026-12-24T10:00:55.745856","symbol":"HMC","direction":"LONG","entry_price":35.16,"shares":46,"notional":1617.36,"invalidation":34.81,"take_profit_price":35.45,"take_profit_trailing_pct":null,"decision_id":418244,"stop_unguarded":false,"current_price":35.17,"mark_ts":"2026-12-24T15:10:07.965790+00:00","mark_basis":"nbbo_mid","mark_bid":35.15,"mark_ask":35.19,"unrealized_pnl":0.46000000000023533,"unrealized_pct":0.028441410693984974}]}
+{"provider":"model_3","open_positions":[]}
