@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[{"shadow_fill_id":27228,"entry_ts":"2026-12-28T09:33:43.456957","symbol":"SNDK","direction":"LONG","entry_price":83.47,"shares":37,"notional":3088.39,"invalidation":83.02,"take_profit_price":84.6,"take_profit_trailing_pct":null,"decision_id":423599,"stop_unguarded":false,"current_price":84.12,"mark_ts":"2026-12-28T14:40:18.796042+00:00","mark_basis":"nbbo_mid","mark_bid":84.11,"mark_ask":84.13,"unrealized_pnl":24.05000000000021,"unrealized_pct":0.7787228944531038}]}
+{"provider":"model_1","open_positions":[]}
