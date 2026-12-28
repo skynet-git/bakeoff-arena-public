@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":27335,"entry_ts":"2026-12-28T10:02:27.997478","symbol":"AXTI","direction":"LONG","entry_price":33.64,"shares":115,"notional":3868.6,"invalidation":33.2,"take_profit_price":34.6,"take_profit_trailing_pct":null,"decision_id":424202,"stop_unguarded":false,"current_price":33.765,"mark_ts":"2026-12-28T15:25:12.362385+00:00","mark_basis":"nbbo_mid","mark_bid":33.72,"mark_ask":33.81,"unrealized_pnl":14.375,"unrealized_pct":0.37158145065398335}]}
+{"provider":"model_3","open_positions":[]}
