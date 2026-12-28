@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":27629,"entry_ts":"2026-12-28T14:11:25.529373","symbol":"NCLH","direction":"LONG","entry_price":17.77,"shares":218,"notional":3873.86,"invalidation":17.46,"take_profit_price":18.06,"take_profit_trailing_pct":null,"decision_id":429577,"stop_unguarded":false,"current_price":17.814999999999998,"mark_ts":"2026-12-28T19:15:05.390242+00:00","mark_basis":"nbbo_mid","mark_bid":17.81,"mark_ask":17.82,"unrealized_pnl":9.809999999999597,"unrealized_pct":0.2532357906584026}]}
+{"provider":"model_3","open_positions":[]}
