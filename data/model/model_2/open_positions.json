@@ -1,1 +1,1 @@
-{"provider":"model_2","open_positions":[{"shadow_fill_id":27631,"entry_ts":"2026-12-28T14:33:29.955635","symbol":"BILI","direction":"LONG","entry_price":12.32,"shares":154,"notional":1897.28,"invalidation":12.28,"take_profit_price":12.52,"take_profit_trailing_pct":null,"decision_id":429802,"stop_unguarded":false,"current_price":12.315000000000001,"mark_ts":"2026-12-28T19:35:03.490361+00:00","mark_basis":"nbbo_mid","mark_bid":12.31,"mark_ask":12.32,"unrealized_pnl":-0.7699999999998468,"unrealized_pct":-0.04058441558440751}]}
+{"provider":"model_2","open_positions":[]}
