@@ -1,1 +1,1 @@
-{"provider":"model_6","open_positions":[]}
+{"provider":"model_6","open_positions":[{"shadow_fill_id":27672,"entry_ts":"2026-12-29T09:36:09.208379","symbol":"BCS","direction":"SHORT","entry_price":21.01,"shares":395,"notional":8298.95,"invalidation":21.06,"take_profit_price":20.9,"take_profit_trailing_pct":null,"decision_id":430453,"stop_unguarded":false,"current_price":20.945,"mark_ts":"2026-12-29T14:40:18.686306+00:00","mark_basis":"nbbo_mid","mark_bid":20.94,"mark_ask":20.95,"unrealized_pnl":25.675000000000505,"unrealized_pct":0.30937648738696466}]}
