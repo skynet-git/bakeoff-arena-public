@@ -1,1 +1,1 @@
-{"provider":"model_1","open_positions":[]}
+{"provider":"model_1","open_positions":[{"shadow_fill_id":27696,"entry_ts":"2026-12-29T09:53:37.932851","symbol":"IMVT","direction":"SHORT","entry_price":36.23,"shares":15,"notional":543.4499999999999,"invalidation":36.7,"take_profit_price":36.0,"take_profit_trailing_pct":null,"decision_id":430709,"stop_unguarded":false,"current_price":36.325,"mark_ts":"2026-12-29T14:54:43.643413+00:00","mark_basis":"nbbo_mid","mark_bid":36.23,"mark_ask":36.42,"unrealized_pnl":-1.4250000000000895,"unrealized_pct":-0.26221363510904216}]}
