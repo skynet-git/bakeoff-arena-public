@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":28037,"entry_ts":"2026-12-29T14:38:36.621952","symbol":"AVAH","direction":"SHORT","entry_price":13.32,"shares":185,"notional":2464.2000000000003,"invalidation":13.36,"take_profit_price":13.15,"take_profit_trailing_pct":null,"decision_id":437496,"stop_unguarded":false,"current_price":13.335,"mark_ts":"2026-12-29T19:49:58.186930+00:00","mark_basis":"nbbo_mid","mark_bid":13.33,"mark_ask":13.34,"unrealized_pnl":-2.775000000000105,"unrealized_pct":-0.11261261261261686}]}
+{"provider":"model_5","open_positions":[]}
