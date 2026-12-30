@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[]}
+{"provider":"model_5","open_positions":[{"shadow_fill_id":28259,"entry_ts":"2026-12-30T11:27:13.806061","symbol":"PLAY","direction":"LONG","entry_price":10.55,"shares":227,"notional":2394.8500000000004,"invalidation":10.45,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":440615,"stop_unguarded":false,"current_price":10.55,"mark_ts":"2026-12-30T16:30:22.394873+00:00","mark_basis":"nbbo_mid","mark_bid":10.54,"mark_ask":10.56,"unrealized_pnl":0.0,"unrealized_pct":0.0}]}
