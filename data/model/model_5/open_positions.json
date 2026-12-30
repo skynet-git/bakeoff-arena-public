@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":28385,"entry_ts":"2026-12-30T14:41:59.921716","symbol":"TRMD","direction":"SHORT","entry_price":40.25,"shares":59,"notional":2374.75,"invalidation":40.35,"take_profit_price":40.05,"take_profit_trailing_pct":null,"decision_id":444880,"stop_unguarded":false,"current_price":40.31,"mark_ts":"2026-12-30T19:49:52.750652+00:00","mark_basis":"nbbo_mid","mark_bid":40.29,"mark_ask":40.33,"unrealized_pnl":-3.540000000000134,"unrealized_pct":-0.1490683229813721}]}
+{"provider":"model_5","open_positions":[]}
