@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[{"shadow_fill_id":28352,"entry_ts":"2026-12-30T14:01:59.813411","symbol":"JLHL","direction":"SHORT","entry_price":19.33,"shares":136,"notional":2628.8799999999997,"invalidation":20.55,"take_profit_price":17.5,"take_profit_trailing_pct":null,"decision_id":443998,"stop_unguarded":false,"current_price":20.285,"mark_ts":"2026-12-30T19:10:20.513991+00:00","mark_basis":"nbbo_mid","mark_bid":20.16,"mark_ask":20.41,"unrealized_pnl":-129.88000000000025,"unrealized_pct":-4.940506983962763}]}
+{"provider":"model_4","open_positions":[]}
