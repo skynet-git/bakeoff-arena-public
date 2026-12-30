@@ -1,1 +1,1 @@
-{"provider":"model_6","open_positions":[]}
+{"provider":"model_6","open_positions":[{"shadow_fill_id":28123,"entry_ts":"2026-12-30T09:42:48.514102","symbol":"RPD","direction":"LONG","entry_price":24.59,"shares":161,"notional":3958.99,"invalidation":24.24,"take_profit_price":25.05,"take_profit_trailing_pct":null,"decision_id":438816,"stop_unguarded":false,"current_price":24.735,"mark_ts":"2026-12-30T14:45:21.043065+00:00","mark_basis":"nbbo_mid","mark_bid":24.7,"mark_ask":24.77,"unrealized_pnl":23.34499999999993,"unrealized_pct":0.5896705978039837}]}
