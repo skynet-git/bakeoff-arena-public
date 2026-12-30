@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[{"shadow_fill_id":28387,"entry_ts":"2026-12-30T14:52:01.073392","symbol":"GENB","direction":"LONG","entry_price":10.95,"shares":133,"notional":1456.35,"invalidation":10.88,"take_profit_price":11.2,"take_profit_trailing_pct":null,"decision_id":445064,"stop_unguarded":false,"current_price":11.004999999999999,"mark_ts":"2026-12-30T19:54:59.123850+00:00","mark_basis":"nbbo_mid","mark_bid":10.99,"mark_ask":11.02,"unrealized_pnl":7.314999999999962,"unrealized_pct":0.5022831050228285}]}
+{"provider":"model_3","open_positions":[]}
