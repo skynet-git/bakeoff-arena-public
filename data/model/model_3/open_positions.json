@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[]}
+{"provider":"model_3","open_positions":[{"shadow_fill_id":28299,"entry_ts":"2026-12-30T12:14:24.898384","symbol":"JBIO","direction":"LONG","entry_price":14.79,"shares":99,"notional":1464.2099999999998,"invalidation":14.55,"take_profit_price":15.2,"take_profit_trailing_pct":null,"decision_id":441713,"stop_unguarded":false,"current_price":14.81,"mark_ts":"2026-12-30T17:20:11.265496+00:00","mark_basis":"nbbo_mid","mark_bid":14.73,"mark_ask":14.89,"unrealized_pnl":1.9800000000001337,"unrealized_pct":0.13522650439487055}]}
