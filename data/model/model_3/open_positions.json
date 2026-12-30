@@ -1,1 +1,1 @@
-{"provider":"model_3","open_positions":[]}
+{"provider":"model_3","open_positions":[{"shadow_fill_id":28309,"entry_ts":"2026-12-30T12:33:42.555299","symbol":"BB","direction":"SHORT","entry_price":14.56,"shares":151,"notional":2198.56,"invalidation":14.68,"take_profit_price":14.1,"take_profit_trailing_pct":null,"decision_id":442179,"stop_unguarded":false,"current_price":14.515,"mark_ts":"2026-12-30T17:40:20.561173+00:00","mark_basis":"nbbo_mid","mark_bid":14.51,"mark_ask":14.52,"unrealized_pnl":6.794999999999989,"unrealized_pct":0.3090659340659336}]}
