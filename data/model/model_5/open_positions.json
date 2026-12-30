@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":28167,"entry_ts":"2026-12-30T10:03:52.613997","symbol":"PANW","direction":"SHORT","entry_price":530.93,"shares":4,"notional":2123.72,"invalidation":535.9,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":439115,"stop_unguarded":false,"current_price":529.845,"mark_ts":"2026-12-30T15:10:20.741846+00:00","mark_basis":"nbbo_mid","mark_bid":529.72,"mark_ask":529.97,"unrealized_pnl":4.339999999999691,"unrealized_pct":0.20435838999490005}]}
+{"provider":"model_5","open_positions":[]}
