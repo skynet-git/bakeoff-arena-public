@@ -1,1 +1,1 @@
-{"provider":"model_4","open_positions":[{"shadow_fill_id":28963,"entry_ts":"2026-12-31T14:16:00.626641","symbol":"BXSL","direction":"LONG","entry_price":20.98,"shares":113,"notional":2370.7400000000002,"invalidation":20.85,"take_profit_price":21.15,"take_profit_trailing_pct":null,"decision_id":455189,"stop_unguarded":false,"current_price":21.045,"mark_ts":"2026-12-31T20:30:17.419907+00:00","mark_basis":"nbbo_mid","mark_bid":21.04,"mark_ask":21.05,"unrealized_pnl":7.3450000000001445,"unrealized_pct":0.30981887511916717}]}
+{"provider":"model_4","open_positions":[]}
