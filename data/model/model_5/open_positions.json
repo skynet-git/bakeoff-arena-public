@@ -1,1 +1,1 @@
-{"provider":"model_5","open_positions":[{"shadow_fill_id":28455,"entry_ts":"2026-12-31T09:35:40.643621","symbol":"UAL","direction":"LONG","entry_price":105.0,"shares":23,"notional":2415.0,"invalidation":104.6,"take_profit_price":null,"take_profit_trailing_pct":0.5,"decision_id":445878,"stop_unguarded":false,"current_price":105.88,"mark_ts":"2026-12-31T14:40:21.020439+00:00","mark_basis":"nbbo_mid","mark_bid":105.82,"mark_ask":105.94,"unrealized_pnl":20.239999999999895,"unrealized_pct":0.8380952380952338}]}
+{"provider":"model_5","open_positions":[]}
